@@ -7,7 +7,7 @@ _Warning: DOMDocument::loadXML(): StartTag: invalid element name in Entity, line
 **1_ Encontrar donde esta el error en lo que ve el validador XML**
 la parte importante es donde dice linea 61, se refriere a esa linea en los contenidos antes de convertirlo en XML. (el output que vemos abajo no nos sirve por que es posterior a validarlo en XML)
 
-para saber de que está hablando hay que buscar esa linea, el en el archivo preprocess_raw_debugString-blablabla.xml que sacamos del zip que bajamos. en dicha linea estaba esto: "...Occupational Therapists <>< />" y se debía a una referencia WEB con el link y las flechitas sin espacio, el parser XML borra el contenido por que es una tag XML mal formado.
+para saber de que está hablando hay que buscar esa linea, el en el archivo XMLcrudo-para_debug-blablabla.xml que sacamos del zip que bajamos. en dicha linea estaba esto: "...Occupational Therapists <>< />" y se debía a una referencia WEB con el link y las flechitas sin espacio, el parser XML borra el contenido por que es una tag XML mal formado.
 
 nota: para poder ver las lineas de texto correctamente con su numero se puede usar http://www.sublimetext.com/ o cualquier otro editor de código
 
