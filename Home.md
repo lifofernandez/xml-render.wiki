@@ -16,7 +16,7 @@ spoiler: la solución es poner espacios entre el link y las flechitas.
 **2_ Encontrar donde esta esto en el Drupal**
 tonss buscamo en toda la pagina (en la de vista de carpeta, no en edicion) las palabras "Occupational Therapists" y encontramos que el error esta acá:  http://materiales.uvq.edu.ar/field-collection/field-bloque/369/edit?destination=node/12
 
-el contenido de ese campo estaba así: Canadian Association of Occupational Therapists. <https://www.caot.ca>
+el contenido de ese campo estaba así: Canadian Association of Occupational Therapists. \<https://www.caot.ca\>
 y debería estar así: Canadian Association of Occupational Therapists. < https://www.caot.ca >
 
 
