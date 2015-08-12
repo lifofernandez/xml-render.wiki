@@ -24,7 +24,7 @@ y debería estar así: Canadian Association of Occupational Therapists. < https:
 ## Recomendaciones autor/editor
 * Subir las fotos con **nombres lo mas descriptivos posibles**, en si estoy hablando del caso Autora.png, es mejor poner el nombre de ella (y quizás agregarle tmb el nombre de la carpeta).
 
-* **no guardar estilos en el **contenido como por ej: 
+* **no guardar estilos en el** contenido como por ej: 
 `style="padding-left: 10px; padding-right: 10px;"`
 [link](http://materiales.uvq.edu.ar/field-collection/field-bloque/342/edit?destination=node/11)
 ó
