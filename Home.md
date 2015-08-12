@@ -32,6 +32,8 @@ y debería estar así: Canadian Association of Occupational Therapists. < https:
 
 * usar `<p></p>` para enmarcar parrafos (en vez de `</br>` que es para saltos de linea)
 
+* usar `<ul><li></li></ul>` en vez de `<p><br/>•</p>`
+
 * **usar una cuenta de autor diferente para cada carpeta**. esto tiene que ver con las imágenes y archivos que se suban... quedan dentro de una carpeta con el nombre del autor, que al final se baja con la carpeta.zip.
 
 no poner números en las los nombres de sección (unidad, apartado, sub apart)
