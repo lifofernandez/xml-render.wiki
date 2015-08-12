@@ -22,14 +22,16 @@ y debería estar así: Canadian Association of Occupational Therapists. < https:
 
 
 ## Recomendaciones autor/editor
-Subir las fotos con nombres lo mas descriptivos posibles, en si estoy hablando del caso Autora.png, es mejor poner el nombre de ella
+* Subir las fotos con **nombres lo mas descriptivos posibles**, en si estoy hablando del caso Autora.png, es mejor poner el nombre de ella (y quizás agregarle tmb el nombre de la carpeta).
 
-no guardar estilos en el texto como por ej: 
-style="padding-left: 10px; padding-right: 10px;"
-http://materiales.uvq.edu.ar/field-collection/field-bloque/342/edit?destination=node/11
+* **no guardar estilos en el **contenido como por ej: 
+`style="padding-left: 10px; padding-right: 10px;"`
+[link](http://materiales.uvq.edu.ar/field-collection/field-bloque/342/edit?destination=node/11)
+ó
+`<table border="0" cellpadding="0" cellspacing="0">`
 
-o <table border="0" cellpadding="0" cellspacing="0">
+* usar <p></p> para enmarcar parrafos (en vez de </br> que es para saltos de linea)
 
-usar una cuenta del autor para crear el contenido. esto tiene que ver con las imágenes y archivos que se suban... quedan dentro de una carpeta con el nombre del autor, que al final se baja con la carpeta.zip.
+* **usar una cuenta de autor diferente para cada carpeta**. esto tiene que ver con las imágenes y archivos que se suban... quedan dentro de una carpeta con el nombre del autor, que al final se baja con la carpeta.zip.
 
 no poner números en las los nombres de sección (unidad, apartado, sub apart)
