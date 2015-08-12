@@ -30,7 +30,7 @@ y debería estar así: Canadian Association of Occupational Therapists. < https:
 ó
 `<table border="0" cellpadding="0" cellspacing="0">`
 
-* usar <p></p> para enmarcar parrafos (en vez de </br> que es para saltos de linea)
+* usar `<p></p>` para enmarcar parrafos (en vez de `</br>` que es para saltos de linea)
 
 * **usar una cuenta de autor diferente para cada carpeta**. esto tiene que ver con las imágenes y archivos que se suban... quedan dentro de una carpeta con el nombre del autor, que al final se baja con la carpeta.zip.
 
